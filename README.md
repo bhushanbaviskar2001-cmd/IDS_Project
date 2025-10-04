@@ -1,0 +1,1 @@
+This repository contains an end-to-end Intrusion Detection System that leverages Python, Keras, pyshark, and Wireshark/tshark to capture network traffic, preprocess and extract features, train a neural network, and analyze traffic in real time. 
